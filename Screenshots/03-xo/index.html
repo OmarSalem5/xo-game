@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>XO Game</h1>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <div class="scoreboard">
+            <p>X: <span id="scoreX">0</span></p>
+            <p>O: <span id="scoreO">0</span></p>
+            <p>Draws: <span id="draws">0</span></p>
+        </div>
+
+        <div class="board" id="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+
+        <button id="restart">Restart Round</button>
+        <button id="reset">Reset Score</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
